@@ -2,7 +2,7 @@
 `https://github.com/OpenSID/dashboard-saas`
 
 # BRANCH
-* main (utama)
+* main (utama/production)
 * dev (pengembangan)
 * lainnya* (branch untuk PR)
 
